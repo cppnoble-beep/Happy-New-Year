@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For My Love, 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Dancing+Script:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body class="locked">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="intro"><h1>Before the year begins, there’s something I want you to know…</h1><p>A little surprise, made with all my love, just for you.</p><button id="open">Open Your Surprise ❤️</button></div>
+<div id="bar"></div><nav id="dots" aria-label="Sections"></nav>
+<main>
+<section data-name="Letter"><h2>A message from my heart</h2><button id="env" aria-label="Open the envelope"><i></i><b>♥</b></button><div id="paper" hidden><p id="letter"></p></div><button class="next" hidden>Continue</button></section>
+<section data-name="Memories"><h2>Our little memories</h2><div id="gallery"></div></section>
+<section data-name="Gift"><h2>A surprise just for you</h2><button id="gift" aria-label="Open the gift"><span class="lid"><em>🎀</em></span><span class="box"></span></button><p id="hint">Tap the gift</p><p id="surprise" class="msg" hidden></p></section>
+<section data-name="2027"><div id="count"></div><div id="party" hidden><h2 class="big">HAPPY NEW YEAR, MY LOVE!</h2><div class="year">2027</div><p>Welcome to 2027. Here’s to another beautiful chapter of our story.</p></div></section>
+<section data-name="My wish"><h2>My wish for us</h2><p id="final" class="msg"></p><p class="sign">With all my love,<br><span id="sender"></span> ❤️</p><button id="replay">Replay the surprise</button></section>
+</main>
+<div id="player"><button id="play" aria-label="Play music">▶</button><div><div id="song"></div><input id="seek" type="range" value="0" max="100" aria-label="Song progress"><small id="time">0:00</small></div><input id="vol" type="range" max="1" step=".05" value=".7" aria-label="Volume"><span id="viz" aria-hidden="true"><i></i><i></i><i></i></span></div>
+<dialog id="box"><img alt=""><p></p><div><button data-d="-1" aria-label="Previous">‹</button><button data-d="0">Close</button><button data-d="1" aria-label="Next">›</button></div></dialog>
+<script src="js/config.js"></script><script src="js/main.js"></script></body></html>
